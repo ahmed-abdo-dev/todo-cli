@@ -1,0 +1,4 @@
+tasks.json
+tasks.json.tmp
+__pycache__/
+*.pyc
